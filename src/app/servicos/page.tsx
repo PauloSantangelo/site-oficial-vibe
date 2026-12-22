@@ -4,7 +4,6 @@ import type React from "react";
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import Header from "@/components/Header";
-import { DM_Serif_Display, Manrope } from "next/font/google";
 import {
   ArrowRight,
   BadgeCheck,
@@ -19,8 +18,8 @@ import {
 } from "lucide-react";
 
 /* ---------------------- Fontes ---------------------- */
-const display = DM_Serif_Display({ subsets: ["latin"], weight: "400" });
-const sans = Manrope({ subsets: ["latin"], weight: ["300", "400", "600", "700"] });
+const display = { className: "vibemed-font-dm-serif-display", variable: "vibemed-fontvar-dm-serif-display", style: { fontFamily: "\"DM Serif Display\", Georgia, serif" } };
+const sans = { className: "vibemed-font-manrope", variable: "vibemed-fontvar-manrope", style: { fontFamily: "\"Manrope\", Arial, sans-serif" } };
 
 /* ---------------------- Cores ---------------------- */
 const NAVY = "#07101E";

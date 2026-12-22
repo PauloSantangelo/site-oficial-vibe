@@ -1,3 +1,10 @@
+/* VIBEMED FONTES GOOGLE NO NAVEGADOR: INICIO */
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=DM+Serif+Display:wght@400&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600;700&display=swap");
+/* VIBEMED FONTES GOOGLE NO NAVEGADOR: FIM */
+
 @import "tailwindcss";
 
 /* ----------------------------------------
@@ -51,3 +58,12 @@ h1, h2, h3, h4, h5, h6,
   background-size: 200% 100%;
   animation: shimmer 3s linear infinite;
 }
+
+
+/* VIBEMED ESTILOS DE FONTES */
+.vibemed-font-playfair-display { font-family: "Playfair Display", Georgia, serif; }
+.vibemed-font-inter { font-family: "Inter", Arial, sans-serif; }
+.vibemed-font-dm-serif-display { font-family: "DM Serif Display", Georgia, serif; }
+.vibemed-font-manrope { font-family: "Manrope", Arial, sans-serif; }
+.vibemed-fontvar-playfair-display--font-serif { --font-serif: "Playfair Display", Georgia, serif; }
+.vibemed-fontvar-inter--font-sans { --font-sans: "Inter", Arial, sans-serif; }

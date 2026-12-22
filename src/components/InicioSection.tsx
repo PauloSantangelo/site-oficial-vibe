@@ -3,11 +3,10 @@
 import { motion, easeInOut } from "framer-motion";
 import Link from "next/link";
 import Image from "next/image";
-import { DM_Serif_Display, Manrope } from "next/font/google";
 
 /* ---------------------- Fontes elegantes ---------------------- */
-const display = DM_Serif_Display({ subsets: ["latin"], weight: "400" });
-const sans = Manrope({ subsets: ["latin"], weight: ["300", "400", "600", "700"] });
+const display = { className: "vibemed-font-dm-serif-display", variable: "vibemed-fontvar-dm-serif-display", style: { fontFamily: "\"DM Serif Display\", Georgia, serif" } };
+const sans = { className: "vibemed-font-manrope", variable: "vibemed-fontvar-manrope", style: { fontFamily: "\"Manrope\", Arial, sans-serif" } };
 
 /* ---------------------- Animações ---------------------- */
 const container = {

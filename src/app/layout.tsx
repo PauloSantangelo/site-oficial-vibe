@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { Playfair_Display, Inter } from "next/font/google";
 import "./globals.css";
 
 /* ------------------------------
@@ -7,17 +6,10 @@ import "./globals.css";
 ------------------------------- */
 
 /* Serif moderna (similar ao estilo do seu logo) */
-const playfair = Playfair_Display({
-  variable: "--font-serif",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-});
+const playfair = { className: "vibemed-font-playfair-display", variable: "vibemed-fontvar-playfair-display--font-serif", style: { fontFamily: "\"Playfair Display\", Georgia, serif" } };
 
 /* Sans moderna para textos e UI */
-const inter = Inter({
-  variable: "--font-sans",
-  subsets: ["latin"],
-});
+const inter = { className: "vibemed-font-inter", variable: "vibemed-fontvar-inter--font-sans", style: { fontFamily: "\"Inter\", Arial, sans-serif" } };
 
 /* ------------------------------
    METADADOS

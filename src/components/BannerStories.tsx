@@ -3,9 +3,8 @@
 import { useState } from "react";
 import { motion, easeInOut } from "framer-motion";
 import Image from "next/image";
-import { DM_Serif_Display } from "next/font/google";
 
-const display = DM_Serif_Display({ subsets: ["latin"], weight: "400" });
+const display = { className: "vibemed-font-dm-serif-display", variable: "vibemed-fontvar-dm-serif-display", style: { fontFamily: "\"DM Serif Display\", Georgia, serif" } };
 
 /* ---------------------- Cor de destaque ---------------------- */
 const GOLD = "#E1AD01";

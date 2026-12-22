@@ -3,13 +3,12 @@
 import WebsitesShowcaseSection from "@/components/WebsitesShowcaseSection";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import { DM_Serif_Display, Manrope } from "next/font/google";
 // Ícones importados para modernizar o design
 import { Smartphone, Code, Zap, CheckCircle, Gauge, User, RefreshCcw } from "lucide-react"; 
 
 /* ---------------------- Fontes ---------------------- */
-const display = DM_Serif_Display({ subsets: ["latin"], weight: "400" });
-const sans = Manrope({ subsets: ["latin"], weight: ["300", "400", "600", "700"] });
+const display = { className: "vibemed-font-dm-serif-display", variable: "vibemed-fontvar-dm-serif-display", style: { fontFamily: "\"DM Serif Display\", Georgia, serif" } };
+const sans = { className: "vibemed-font-manrope", variable: "vibemed-fontvar-manrope", style: { fontFamily: "\"Manrope\", Arial, sans-serif" } };
 
 const GOLD = "#E1AD01";
 const TEXT_COLOR = "text-slate-900"; // Cor do texto principal para fundo branco

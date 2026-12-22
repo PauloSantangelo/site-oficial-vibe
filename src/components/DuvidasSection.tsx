@@ -3,11 +3,10 @@
 import { useState, useMemo } from "react";
 import { motion, AnimatePresence, Variants, easeInOut } from "framer-motion";
 import { ChevronDown, HelpCircle } from "lucide-react";
-import { DM_Serif_Display, Manrope } from "next/font/google";
 
 /* ---------------------- Fontes ---------------------- */
-const display = DM_Serif_Display({ subsets: ["latin"], weight: "400" });
-const sans = Manrope({ subsets: ["latin"], weight: ["300","400","600","700"] });
+const display = { className: "vibemed-font-dm-serif-display", variable: "vibemed-fontvar-dm-serif-display", style: { fontFamily: "\"DM Serif Display\", Georgia, serif" } };
+const sans = { className: "vibemed-font-manrope", variable: "vibemed-fontvar-manrope", style: { fontFamily: "\"Manrope\", Arial, sans-serif" } };
 
 interface Duvida { pergunta: string; resposta: string }
 
