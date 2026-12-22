@@ -2,7 +2,6 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
-import Image from "next/image";
 import { ArrowLeft, RotateCcw } from "lucide-react";
 
 // IDENTIDADE VIBEMED
@@ -688,20 +687,8 @@ export default function TesteDeArquetiposPage() {
         fontFamily: "Helvetica, Arial, sans-serif",
       }}
     >
-      {/* LOGO VIBEMED */}
 
-      <header className="border-b border-[#E8EDF2]">
-        <div className="mx-auto flex max-w-5xl items-center justify-center px-6 py-4 sm:justify-start">
-          <Image
-            src="/logo.webp"
-            alt="Agência VibeMed"
-            width={200}
-            height={90}
-            priority
-            className="h-auto w-[165px] object-contain sm:w-[190px]"
-          />
-        </div>
-      </header>
+      
 
       {/* TELA INICIAL */}
 
